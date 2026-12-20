@@ -65,11 +65,11 @@ class Solution {
         }
         if (ch == '{') {
 
-            index++; // skip "{"
+            index++; 
 
             Set<String> set = parse(s);
 
-            index++; // skip "}"
+            index++; 
 
             return set;
         }
